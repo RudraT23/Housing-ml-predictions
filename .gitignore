@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary atomic artifact writes
+*.tmp
+
+# Local Streamlit secrets
+.streamlit/secrets.toml
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+*.pkl
+*.csv
+*.tmp
+__pycache__/
+.ipynb_checkpoints/
